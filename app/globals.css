@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    /* Color Palette - Luxury Hotel Theme */
+    --background: 0 0% 99%;
+    --foreground: 29 15% 23%;
+    --card: 0 0% 100%;
+    --card-foreground: 29 15% 23%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 29 15% 23%;
+    /* Deep Forest Green - Primary */
+    --primary: 142 35% 32%;
+    --primary-foreground: 0 0% 98%;
+    /* Warm Beige/Cream - Secondary */
+    --secondary: 34 60% 88%;
+    --secondary-foreground: 29 15% 23%;
+    /* Soft Gray - Muted */
+    --muted: 0 0% 88%;
+    --muted-foreground: 0 0% 45%;
+    /* Gold Accent */
+    --accent: 42 89% 52%;
+    --accent-foreground: 29 15% 23%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 91%;
+    --input: 0 0% 95%;
+    --ring: 142 35% 32%;
+    --chart-1: 142 35% 32%;
+    --chart-2: 34 60% 88%;
+    --chart-3: 42 89% 52%;
+    --chart-4: 29 15% 23%;
+    --chart-5: 0 0% 88%;
+    --radius: 0.75rem;
+    --sidebar-background: 0 0% 99%;
+    --sidebar-foreground: 29 15% 23%;
+    --sidebar-primary: 142 35% 32%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 42 89% 52%;
+    --sidebar-accent-foreground: 29 15% 23%;
+    --sidebar-border: 0 0% 91%;
+    --sidebar-ring: 142 35% 32%;
+  }
+  
+  .dark {
+    --background: 29 15% 13%;
+    --foreground: 0 0% 95%;
+    --card: 29 15% 18%;
+    --card-foreground: 0 0% 95%;
+    --popover: 29 15% 18%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 142 35% 45%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 34 60% 25%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 0 0% 25%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 42 89% 60%;
+    --accent-foreground: 29 15% 13%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 25%;
+    --input: 0 0% 20%;
+    --ring: 142 35% 45%;
+    --chart-1: 142 35% 45%;
+    --chart-2: 34 60% 50%;
+    --chart-3: 42 89% 60%;
+    --chart-4: 0 0% 95%;
+    --chart-5: 0 0% 70%;
+    --sidebar-background: 29 15% 13%;
+    --sidebar-foreground: 0 0% 95%;
+    --sidebar-primary: 142 35% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 42 89% 60%;
+    --sidebar-accent-foreground: 29 15% 13%;
+    --sidebar-border: 0 0% 25%;
+    --sidebar-ring: 142 35% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+  }
+}
